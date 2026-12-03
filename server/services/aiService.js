@@ -14,7 +14,7 @@ const getModel = () => {
     throw new Error('Gemini API key is not configured. Please set GEMINI_API_KEY in server/.env');
   }
   const genAI = new GoogleGenerativeAI(apiKey);
-  return genAI.getGenerativeModel({ model: 'gemini-3.6-flash' });
+  return genAI.getGenerativeModel({ model: 'gemini-3.5-flash-lite' });
 
 };
 
